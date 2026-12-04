@@ -1,0 +1,105 @@
+body {
+    background-color: #F4F7FB;
+
+}
+
+.Main-Page {
+    width: 65%;
+    margin: auto;
+    padding: auto;
+    font-family: Arial;
+    background-color: white;
+}
+
+.card-top {
+    background-color: darkblue;
+    color: whitesmoke;
+    text-align: center;
+}
+
+.links a {
+    color: whitesmoke;
+}
+
+/* .card-am{
+} */
+.Card-AM-title {
+    color: darkblue;
+}
+
+.front-end {
+    display: inline;
+}
+
+#front-end {
+    color: darkblue;
+
+}
+
+.profile-pic {
+    width: 10%;
+    float: left;
+}
+
+.link-github a {
+    display: inline-block;
+    background-color: #0B65AD;
+    color: white;
+}
+
+/* .Card-MS{
+
+} */
+.ms-title {
+    color: darkblue;
+}
+
+.Skill-item {
+    float: left;
+    width: 25%;
+    background-color: #F4F7FB;
+}
+
+.Skill-item h3 {
+    color: #0B65AD;
+}
+
+.Experience-item {
+    background-color: aqua;
+}
+.Card-EXP-title {
+    color: darkblue;
+}
+
+.company-name {
+    color: blue;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+.card-cm {
+    background-color: #18487B;
+    color: white;
+}
+
+.links a {
+    display: inline-block;
+    color: white;
+}
+
+.Card-Footer {
+    text-align: center;
+    background-color: #071A35;
+    color: white;
+}
+.Card-Footer p{
+    text-align: center;
+    background-color: #071A35;
+    color: white;
+    display: inline-block;
+}
+#rights {
+    color: blue;
+}
